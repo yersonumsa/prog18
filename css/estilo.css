@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(3, 107, 111);
+}
+h1{
+    background-color: rgb(96, 161, 164);
+    color: rgb(65, 99, 100);
+}
+p{
+    background-color: rgb(73, 227, 176);
+    color: rgb(27, 50, 80);
+}
+img{
+    width: 150px;
+    height: 100px;
+    border-radius: 12px;
+}
+.parrafo{
+    background-color: rgb(158, 145, 3);
+    color: rgb(251, 255, 0);
+    font-family: 'Courier New';
+}
+.rojo{
+    background-color: rgb(124, 8, 8);
+    color: rgb(255, 0, 0);
+    font-family: 'Gill Sans';
+}
+.verde{
+    background-color: rgb(2, 70, 6);
+    color: rgb(0, 158, 53);
+    font-family: 'Trebuchet MS';
+}
+#celeste{
+    background-color: rgb(0, 87, 92);
+    color: rgb(0, 255, 234);
+    font-family: 'Times New Roman'f;
+}
